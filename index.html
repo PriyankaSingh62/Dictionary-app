@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionary App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-book"></i> Dictionary App</h1>
+            <p class="subtitle">Look up word definitions instantly</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Enter a word to search..." autocomplete="off">
+                <button id="searchBtn" class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <div class="search-suggestions" id="searchSuggestions"></div>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Searching for definition...</p>
+        </div>
+
+        <div class="error-message" id="errorMessage"></div>
+
+        <div class="results" id="results">
+            <div class="word-header">
+                <h2 id="wordTitle"></h2>
+                <button id="playAudio" class="audio-btn" title="Play pronunciation">
+                    <i class="fas fa-volume-up"></i>
+                </button>
+            </div>
+            
+            <div class="phonetic" id="phonetic"></div>
+            
+            <div class="meanings" id="meanings"></div>
+            
+            <div class="examples" id="examples">
+                <h3>Examples</h3>
+                <div id="examplesList"></div>
+            </div>
+        </div>
+
+        <div class="no-results" id="noResults">
+            <i class="fas fa-search"></i>
+            <h3>No word searched yet</h3>
+            <p>Enter a word above to get started</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Powered by Free Dictionary API</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
